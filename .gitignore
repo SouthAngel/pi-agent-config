@@ -1,2 +1,10 @@
 # pi sessions
+agent/bin/
+agent/install/
+agent/npm/
 agent/sessions/
+agent/models*
+agent/trust*
+agent/auth*
+*.exe
+*.zip
